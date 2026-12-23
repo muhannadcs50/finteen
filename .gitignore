@@ -1,0 +1,40 @@
+# Dependencies, caches, generated builds and local QA
+node_modules/
+dist/
+.pnpm-store/
+.qa/
+.tools/
+.vite/
+.cache/
+coverage/
+*.tsbuildinfo
+*.log
+tmp/
+temp/
+
+# Local settings and deployment metadata
+*.local
+.env
+.env.*
+.envrc
+.vercel/
+.git-credentials
+.netrc
+.ssh/
+.secrets/
+secrets/
+credentials*.json
+*credentials*.json
+secrets*.json
+tokens*.json
+*.token
+*.pem
+*.key
+*.p12
+*.pfx
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

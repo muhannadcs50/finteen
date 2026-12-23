@@ -1,0 +1,7 @@
+nodeLinker: hoisted
+storeDir: .pnpm-store
+packageImportMethod: copy
+allowBuilds:
+  esbuild: true
+overrides:
+  "vite>postcss": 8.5.35
